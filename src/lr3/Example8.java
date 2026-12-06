@@ -4,7 +4,7 @@ import java.util.Random;
 
 public class Example8 {
     public static void main(String[] args) {
-        int[] values = new Random().ints(15, -20, 21).toArray();
+        int[] values = new Random().ints(5, -20, 21).toArray();
         int min = values[0];
         for (int value : values) min = Math.min(min, value);
         System.out.println("Массив: " + java.util.Arrays.toString(values));
