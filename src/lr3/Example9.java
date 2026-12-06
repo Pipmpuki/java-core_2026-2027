@@ -13,6 +13,6 @@ public class Example9 {
             values[left] = values[right];
             values[right] = temp;
         }
-        System.out.println("По убыванию: " + Arrays.toString(values));
+        System.out.println("в порядке убыванию: " + Arrays.toString(values));
     }
 }
