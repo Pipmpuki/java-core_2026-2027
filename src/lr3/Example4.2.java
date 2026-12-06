@@ -13,15 +13,13 @@ class Example4_2 {
             return;
         }
         long sum = 0;
-        boolean first = true;
         for (int number = 1; number <= count; number++) {
             if (number % 5 == 2 || number % 3 == 1) {
-                if (!first) System.out.print(" + ");
                 System.out.print(number);
+                System.out.print(" ");
                 sum += number;
-                first = false;
             }
         }
-        System.out.println(" = " + sum);
+        System.out.println("= " + sum);
     }
 }
